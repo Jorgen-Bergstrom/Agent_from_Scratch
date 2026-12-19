@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Sync BLOG_DRAFT.md to the Hugo website.
+"""Sync tool_calling_agent_from_scratch.md to the Hugo website.
 
 The draft in this repository is the master copy. The website post is
-generated; edit BLOG_DRAFT.md and re-run this script instead of editing the
-website copy directly.
+generated; edit tool_calling_agent_from_scratch.md and re-run this script
+instead of editing the website copy directly.
 """
 
 from __future__ import annotations
@@ -18,7 +18,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_SOURCE = REPO_ROOT / "BLOG_DRAFT.md"
+DEFAULT_SOURCE = REPO_ROOT / "tool_calling_agent_from_scratch.md"
 DEFAULT_TARGET = (
     REPO_ROOT.parent
     / "Website"

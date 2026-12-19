@@ -1,5 +1,5 @@
 .venv/
 __pycache__/
 *.py[cod]
-BLOG_DRAFT.md
+/tool_calling_agent_from_scratch.md
 not_used/
